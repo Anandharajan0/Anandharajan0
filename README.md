@@ -1,28 +1,50 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=175&section=header&text=Hi%2C%20I'm%20Anandharajan&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Developer&descSize=16&descAlignY=62" width="100%" alt="Header" />
+</div>
+
 <p align="center">
-  <img src="./header.svg" alt="Anandharajan" width="100%" />
+  Building reliable backend systems, APIs, databases, and full-stack web apps from India.
 </p>
 
-I'm Anandharajan, a developer from India focused on backend systems, transactional data pipelines, and reliable software infrastructure.
+---
 
-Right now I'm building **[customer-sync-engine](https://github.com/Anandharajan0/customer-sync-engine)** (Syncit), an event-sourced customer state and workflow engine in Go and Postgres.
+### About Me
 
-### Featured Projects
+- Focused on **backend engineering**, **relational databases**, and **full-stack TypeScript/React** applications
+- Comfortable across **Go**, **Java**, **TypeScript**, **Python**, and **SQL**
+- Interested in distributed systems, transactional correctness, concurrency, and clean developer tooling
+- Personal site: **[ananadharajan.github.io](https://ananadharajan.github.io)**
 
-- **[customer-sync-engine](https://github.com/Anandharajan0/customer-sync-engine)** (`Go`, `PostgreSQL 16`, `River Queue`) — Append-only event ledger with single-transaction outbox scheduling, tenant RLS isolation, out-of-order LWW state reconstruction, isolated replay generations, and lease-guarded workflows.
-- **[payguard](https://github.com/Anandharajan0/payguard)** (`Java`) — Payment verification and safety project.
-- **[ananadharajan.github.io](https://github.com/Anandharajan0/ananadharajan.github.io)** (`HTML`) — Personal portfolio site.
+---
 
-### Stack
+### Tech Stack
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,java,ts,py,react,tailwind,postgres,docker,git,vscode" alt="Tech Stack" />
+</p>
 
-### Currently exploring
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | Go, Java, TypeScript, Python, SQL, HTML/CSS |
+| **Backend & Data** | PostgreSQL, REST APIs, Background Workers, Row-Level Security |
+| **Frontend** | React, Vite, TailwindCSS |
+| **Dev & Infra** | Docker, Git, GitHub Actions, Linux / Windows |
 
-- Transactional outboxes and contiguous per-aggregate sequence allocation in Postgres
-- Deterministic event replay and causal watermarks for out-of-order webhooks
-- Concurrency verification with Go `-race`, DB lease locking, and TLA+ invariants
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Anandharajan0&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/Anandharajan0?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore%20Work-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <a href="https://ananadharajan.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
